@@ -245,8 +245,8 @@ fallback `#64748b`. Render the bar with per-segment `whileInView scaleX`.
 - **Navbar** — fixed, blur-on-scroll. Scroll-spy via `IntersectionObserver`
   (`rootMargin: '-40% 0px -55% 0px'`). Active item = cyan + small fading dot
   (NOT a `layoutId` pill — it streaks). Scroll progress bar at the bottom edge
-  using `useMotionValue`+`useSpring`+`useTransform(s, v => \`${v}%\`)`. Mobile
-  hamburger via `AnimatePresence`.
+  using `useMotionValue` + `useSpring` + `useTransform` (map the value to a
+  percent string for the bar width). Mobile hamburger via `AnimatePresence`.
 - **Hero** — full-height `mesh-bg`, ambient blurred orbs (float keyframes),
   badge with `AnimatedShinyText`, **full name** in `.gradient-text-shimmer`,
   `WordRotate` job titles + blinking cursor, CTA buttons, social icons

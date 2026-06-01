@@ -47,8 +47,13 @@ EACH `motion.li` its own `whileInView` + `viewport={{ once:true, margin:'-20px' 
 `transition:{ type:'spring', stiffness:280, damping:18 }`.
 
 ## 9. MotionValue `.to()` doesn't exist in Framer Motion v12
-`spring.to(v => \`${v}%\`)` → blank render / runtime error. **Fix:**
-`const width = useTransform(spring, v => \`${v}%\`)` then `style={{ width }}`.
+Calling `.to()` on a spring → blank render / runtime error. **Fix:** map it with
+`useTransform` and pass the result to `style`:
+```jsx
+const width = useTransform(spring, v => `${v}%`)
+// ...
+<motion.div style={{ width }} />
+```
 
 ## 10. `layoutId` nav pill streaks
 A shared-layout `layoutId` indicator on nav items can animate as a full-width

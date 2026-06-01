@@ -99,10 +99,11 @@ Read `references/gotchas.md` for the full list. The headline ones:
 6. **Hover should feel springy**: `whileHover={{ y:-6, transition:{ type:'spring',
    stiffness:280, damping:18 } }}` — a bare `whileHover={{y:-4}}` uses a linear
    tween and feels cheap.
-7. **MotionValue → CSS string**: use `useTransform(spring, v => \`${v}%\`)`,
-   NOT `spring.to(...)` (not available in Framer Motion v12). Animating a
-   scroll progress bar via plain `style={{width:`${n}%`}}` + state also works
-   but is janky; prefer `useMotionValue`+`useSpring`+`useTransform`.
+7. **MotionValue → CSS string**: convert the spring with `useTransform` (map the
+   value to a percent string), NOT `spring.to(...)` — `.to()` does not exist in
+   Framer Motion v12. Driving a scroll progress bar from React state with an
+   inline width string also works but is janky; prefer
+   `useMotionValue` + `useSpring` + `useTransform`. See `references/gotchas.md` #9.
 8. **Nav active indicator with `layoutId`** can stretch into a full-width
    artifact across the page during scroll. Prefer a small fading dot
    (`AnimatePresence` + scale) over a shared-layout pill if you see streaking.
