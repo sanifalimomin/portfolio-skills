@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-from-profiles",
+  "version": "1.0.0",
+  "description": "Build a modern, animated personal portfolio website from a user's GitHub and LinkedIn profiles. Scaffolds a React + Vite + Tailwind CSS v4 + Framer Motion single-page app with Hero, About, Skills, Experience, Hackathons, Projects, Education, Recommendations, and Contact sections, plus scroll-triggered animations and a dark theme.",
+  "author": {
+    "name": "Sanif Ali Momin",
+    "email": "sanifalimomin@gmail.com"
+  },
+  "homepage": "https://github.com/sanifalimomin/portfolio-skill",
+  "keywords": [
+    "portfolio",
+    "react",
+    "vite",
+    "tailwindcss",
+    "framer-motion",
+    "github",
+    "linkedin",
+    "scaffold"
+  ],
+  "license": "MIT"
+}
