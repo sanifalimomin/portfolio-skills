@@ -36,7 +36,29 @@ Once installed, the skill triggers on phrases like *"create a portfolio"*,
 Provide your GitHub URL, LinkedIn URL, and target folder. Because LinkedIn blocks
 automated scraping, paste your LinkedIn recommendations when asked. The skill
 plans the design, scaffolds the app, builds every section from your scraped
-profile data, verifies the build, and gives you Vercel deploy steps.
+profile data, verifies the build, and deploys to Vercel.
+
+## What you get
+
+- **Stack:** React + Vite + Tailwind CSS v4 + Framer Motion + lucide-react
+- **Sections:** Navbar (scroll-spy + progress bar), Hero (rotating title,
+  shimmer badge), About (live GitHub stats + spring counters), Skills,
+  Experience (timeline), Hackathons, Projects, Education, Recommendations
+  (draggable testimonial deck), Contact, Footer
+- **Animations:** scroll-triggered reveals, staggered grids, springy hovers,
+  blur-fade section intros, cursor-follow spotlight cards
+- **Deploy:** `vercel.json` + a complete Vercel guide (CLI and GitHub routes)
+
+## Skill reference files
+
+| File | Purpose |
+|------|---------|
+| `SKILL.md` | Workflow, gotchas, example, publishing notes |
+| `references/setup.md` | `vite.config.js`, `index.css`, `vercel.json` |
+| `references/components.md` | Copy-paste code for every component |
+| `references/gotchas.md` | 13 hard-won pitfalls + fixes |
+| `references/verify.md` | Build gate + Playwright screenshot check |
+| `references/deploy.md` | Full Vercel deployment (CLI + dashboard) |
 
 ## Repository layout
 
@@ -55,7 +77,9 @@ portfolio-skill/
 │                   ├── setup.md
 │                   ├── components.md
 │                   ├── gotchas.md
-│                   └── verify.md
+│                   ├── verify.md
+│                   └── deploy.md
+├── LICENSE
 └── README.md
 ```
 

@@ -71,9 +71,11 @@ Full reusable code lives in `references/components.md`.
 - Optionally drive the dev server with Playwright (`chromium`) and screenshot
   each section to catch layout/animation issues — see `references/verify.md`.
 
-### 6. Deploy guidance
-Add `vercel.json` (SPA rewrite). Tell the user: `npx vercel --prod` or connect
-the repo in the Vercel dashboard.
+### 6. Deploy to Vercel
+Add `vercel.json` (SPA rewrite), confirm `npm run build` passes, then deploy via
+the Vercel CLI (`vercel` → `vercel --prod`) or by importing the GitHub repo in
+the Vercel dashboard (auto-deploys on push). Full steps, build settings, custom
+domains, and troubleshooting are in `references/deploy.md`.
 
 ## Critical gotchas (these WILL bite you)
 
